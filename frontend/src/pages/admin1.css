@@ -1,0 +1,110 @@
+
+
+/* ====== Form ====== */
+.admin-form {
+  display: flex;
+  flex-direction: column; /* 👈 đổi sang dọc */
+  gap: 15px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 500px; /* form nhỏ gọn */
+}
+
+.admin-form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="email"],
+.admin-form input[type="password"] {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.admin-form input:focus {
+  border-color: #4b6bfb;
+  box-shadow: 0 0 4px rgba(75, 107, 251, 0.3);
+}
+
+.admin-form button {
+  width: fit-content;
+  align-self: flex-end;
+  padding: 10px 18px;
+  border: none;
+  background: #4b6bfb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.admin-form button:hover {
+  background: #3451db;
+}
+
+/* ====== Bảng ====== */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.admin-table thead {
+  background: #4b6bfb;
+  color: white;
+  text-transform: uppercase;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-table tr:hover {
+  background: #f2f5ff;
+  transition: 0.2s;
+}
+
+/* ====== Nút hành động ====== */
+.admin-table button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  margin: 0 4px;
+  transition: 0.3s;
+}
+
+.admin-table button.edit {
+  background: #ffc107;
+}
+
+.admin-table button.edit:hover {
+  background: #e0a800;
+}
+
+.admin-table button.delete {
+  background: #dc3545;
+}
+
+.admin-table button.delete:hover {
+  background: #b52a36;
+}
